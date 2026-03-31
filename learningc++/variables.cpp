@@ -7,6 +7,9 @@ int main(){
     int y;
     x = 5;
     y = 9;
+    x +=2;
+    y *=10;
+    x -=4;
     cout<<x<<endl;
     cout<<x+8<<endl;
     cout<<y<<endl;
